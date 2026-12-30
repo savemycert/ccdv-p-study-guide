@@ -6,6 +6,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 
 ## Contents
 
+- [What is free and what is paid for CCDV-P](#what-is-free-and-what-is-paid-for-ccdv-p)
 - [Exam at a glance](#exam-at-a-glance)
 - [Exam domains](#exam-domains)
 - [Syllabus checklist](#syllabus-checklist)
@@ -20,6 +21,15 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 - [How to study for CCDV-P](#how-to-study-for-ccdv-p)
 - [Sample questions](sample-questions.md)
 - [Free resources](#free-resources)
+
+## What is free and what is paid for CCDV-P
+
+- **In this repo:** 20 original [sample questions](sample-questions.md), with every option explained.
+- **On SaveMyCert, no account:** [25 sample questions](https://www.savemycert.com/practice/claude-certified-developer-professional/sample-questions/?utm_source=github&utm_medium=readme&utm_campaign=ccdv-p-study-guide) with every option explained, plus 2 more practice questions a day.
+- **Free account:** every lesson, 5 practice questions a day and one 10-question timed mock.
+- **Pro, $39 once:** unlimited practice and full-length mocks. You pay once for this exam. It is not a subscription.
+
+These questions follow the CCDV-P [exam guide, version 1.0](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf), in effect since November 2026. None are copied from the real exam.
 
 ## Exam at a glance
 
